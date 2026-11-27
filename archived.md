@@ -57,6 +57,7 @@ A snapshot of the Web Desktop version should still be available on Internet Arch
 [Pangolin Desktop](https://github.com/dahliaOS/pangolin_desktop) |
 [SantaOS](https://web.archive.org/web/20230124112842/http://jeremymakes.com/SantaOS/) |
 [Hugo Doueli \| Portfolio 2022](https://github.com/Ormidales/portfolio/) |
+[Jazmin Jones](https://web.archive.org/web/20240304025305/https://www.jazminjones.com/) |
 [Mastodon Flock](https://github.com/WesSouza/mastodon-flock) |
 [Sergio Diaz Schiaffino](https://web.archive.org/web/20240425135157/https://www.sergiodiazschiaffino.com/) |
 [chloédigital](https://web.archive.org/web/20230412051508/https://chloedigital.com/) |

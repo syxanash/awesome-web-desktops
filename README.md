@@ -138,7 +138,6 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [HoleNet Cobalt](https://holenet.info) | ![locked](assets/locked.png) private |
 [Chrisbin's MacBook Pro](https://chrisbinsunny.github.io/chrishub) | [![open](assets/open.png) available](https://github.com/chrisbinsunny/chrishub) |
 [Ignasi Monreal](https://www.ignasimonreal.com) | ![locked](assets/locked.png) private |
-[Jazmin Jones](https://www.jazminjones.com) | ![locked](assets/locked.png) private |
 [Ɀeus' Stadt](https://zeusofthecrows.neocities.org) | [![open](assets/open.png) available](https://github.com/ZeusOfTheCrows/zeusofthecrows.github.io) |
 [Win11 Svelte](https://win11-svelte.vercel.app) | [![open](assets/open.png) available](https://github.com/yashash-pugalia/win11-svelte) |
 [The Secret History of Mac Gaming](https://secrethistoryofmacgaming.com) | ![locked](assets/locked.png) private |
@@ -286,7 +285,7 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [RomaOS](https://romariojonas.com) | [![open](assets/open.png) available](https://github.com/Romadeoliveira3/portifolio) |
 [Cyber Scales Desktop](https://codlin.me/aquarium/cyber-scales-desktop) | [![open](assets/open.png) available](https://github.com/Codfisher/cod-aquarium/tree/main/content/aquarium/cyber-scales-desktop) | Some parts of the website require WebGPU |
 [maddycha](https://maddycha.com) | ![locked](assets/locked.png) private |
-[Poliqu.art 98](https://poliqu.art) | ![locked](assets/locked.png) private |
+[Poliqu.art 98](https://poliqu.art/98/welcome) | ![locked](assets/locked.png) private |
 [PatOS](https://www.patcanella.com/classic/) | ![locked](assets/locked.png) private | Works best in<br>Chromium based browsers |
 [Windows 99](https://win99.dev) | ![locked](assets/locked.png) private | You must create a new user<br>in the login screen first<br>before accessing the desktop |
 [Lucy's Computer](https://lucypham.github.io/desktop-archive/) | ![locked](assets/locked.png) private |
