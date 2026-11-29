@@ -367,6 +367,7 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [LunarOS](https://lunarhaze.co) | ![locked](assets/locked.png) private | 21+ age check<br>on first visit |
 [NAVI OS](https://naviweb.neocities.org) | ![locked](assets/locked.png) private |
 [Phosphor OS](https://iqbalsurya.com) | ![locked](assets/locked.png) private |
+[Vorssaint](https://vorssaint.com) | ![locked](assets/locked.png) private |
 
 ## Archived
 
