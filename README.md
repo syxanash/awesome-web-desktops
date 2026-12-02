@@ -266,7 +266,7 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [Paul's Web Desktop](https://peaberberian.github.io) | [![open](assets/open.png) available](https://github.com/peaBerberian/peaberberian.github.io) |
 [soso radio](https://www.sosoradio.co) | ![locked](assets/locked.png) private |
 [PortfolioXP](https://pauljaguin.com) | [![open](assets/open.png) available](https://github.com/UnMugViolet/portfolio) |
-[LisaUI](http://alpha.lisagui.com) | ![locked](assets/locked.png) private |
+[LisaUI](https://alpha.lisagui.com) | ![locked](assets/locked.png) private |
 [Aperture94](https://alicjabuchowicz.com) | ![locked](assets/locked.png) private |
 [Mac OS 9](https://os9.ca) | [![open](assets/open.png) available](https://github.com/siddhartha77/os9) |
 [Open Web Desktop](https://atproto-os.pages.dev) | [![open](assets/open.png) available](https://github.com/owdproject/client) |
