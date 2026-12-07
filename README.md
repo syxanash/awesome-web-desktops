@@ -362,12 +362,12 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [A Macintosh in 1997](https://dialup.rip) | ![locked](assets/locked.png) private |
 [COMETLINK 96](https://56k.rip) | ![locked](assets/locked.png) private |
 [KWSX Radio](https://radio.kwsx.online) | ![locked](assets/locked.png) private |
-[VAMPII.OS](https://vampuwu.github.io/vampii-os/) | [![open](assets/open.png) available](https://github.com/Vampuwu/vampii-os) |
 [SpaceOS](https://kadraa.space) | ![locked](assets/locked.png) private |
 [LunarOS](https://lunarhaze.co) | ![locked](assets/locked.png) private | 21+ age check<br>on first visit |
 [NAVI OS](https://naviweb.neocities.org) | ![locked](assets/locked.png) private |
 [Phosphor OS](https://iqbalsurya.com) | ![locked](assets/locked.png) private |
 [Vorssaint](https://vorssaint.com) | ![locked](assets/locked.png) private |
+[André Smit](https://andresmit.co.za) | [![open](assets/open.png) available](https://github.com/iiSmitty/my-website) |
 
 ## Archived
 
