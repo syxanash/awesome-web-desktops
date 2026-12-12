@@ -286,7 +286,7 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [Cyber Scales Desktop](https://codlin.me/aquarium/cyber-scales-desktop) | [![open](assets/open.png) available](https://github.com/Codfisher/cod-aquarium/tree/main/content/aquarium/cyber-scales-desktop) | Some parts of the website require WebGPU |
 [maddycha](https://maddycha.com) | ![locked](assets/locked.png) private |
 [Poliqu.art 98](https://poliqu.art/98/welcome) | ![locked](assets/locked.png) private |
-[PatOS](https://www.patcanella.com/classic/) | ![locked](assets/locked.png) private | Works best in<br>Chromium based browsers |
+[PatOS](https://www.patcanella.com/classic/) | ![locked](assets/locked.png) private | Works best with<br>Chromium based browsers |
 [Windows 99](https://win99.dev) | ![locked](assets/locked.png) private | You must create a new user<br>in the login screen first<br>before accessing the desktop |
 [Lucy's Computer](https://lucypham.github.io/desktop-archive/) | ![locked](assets/locked.png) private |
 [project vv](https://projectvv.de) | ![locked](assets/locked.png) private |
@@ -368,6 +368,7 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [Phosphor OS](https://iqbalsurya.com) | ![locked](assets/locked.png) private |
 [Vorssaint](https://vorssaint.com) | ![locked](assets/locked.png) private |
 [André Smit](https://andresmit.co.za) | [![open](assets/open.png) available](https://github.com/iiSmitty/my-website) |
+[Windows 3.1](https://cyberkateto.ink) | ![locked](assets/locked.png) private | Works best with<br>Chromium based browsers |
 
 ## Archived
 
