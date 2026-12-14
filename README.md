@@ -261,7 +261,6 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [BogdanOS](https://os.bgevko.com) | [![open](assets/open.png) available](https://github.com/bgevko/bogdan-os) |
 [Hatim Benhsain](https://hatimbenhsain.github.io) | [![open](assets/open.png) available](https://github.com/hatimbenhsain/hatimbenhsain.github.io) |
 [lok.computer](https://lok.computer) | ![locked](assets/locked.png) private |
-[Mac Themes Garden](https://macthemes.garden) | ![locked](assets/locked.png) private |
 [my old computer](https://www.windows98.website) | [![open](assets/open.png) available](https://github.com/xero/windows98.website) |
 [Paul's Web Desktop](https://peaberberian.github.io) | [![open](assets/open.png) available](https://github.com/peaBerberian/peaberberian.github.io) |
 [soso radio](https://www.sosoradio.co) | ![locked](assets/locked.png) private |
@@ -369,6 +368,8 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [Vorssaint](https://vorssaint.com) | ![locked](assets/locked.png) private |
 [André Smit](https://andresmit.co.za) | [![open](assets/open.png) available](https://github.com/iiSmitty/my-website) |
 [Windows 3.1](https://cyberkateto.ink) | ![locked](assets/locked.png) private | Works best with<br>Chromium based browsers |
+[Warnet Nusantara.Net](https://warnet-nusantara.pages.dev) | [![open](assets/open.png) available](https://github.com/kelvindesman/warnet-nusantara) | Credetianls are on<br>a post-it on the desktop |
+[RatbagTrashOS](https://ratbagtrash.com) | ![locked](assets/locked.png) private |
 
 ## Archived
 
