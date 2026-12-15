@@ -371,6 +371,7 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [Warnet Nusantara.Net](https://warnet-nusantara.pages.dev) | [![open](assets/open.png) available](https://github.com/kelvindesman/warnet-nusantara) | Credetianls are on<br>a post-it on the desktop |
 [RatbagTrashOS](https://ratbagtrash.com) | ![locked](assets/locked.png) private |
 [ChannelHell](https://channelhell.net) | ![locked](assets/locked.png) private |
+[RetroHexChat](https://retrohexchat.app) | [![open](assets/open.png) available](https://github.com/rodrigomarchi/retrohexchat) |
 
 ## Archived
 
