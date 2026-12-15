@@ -8,7 +8,7 @@
 * New categories, or improvements to the existing categorization are welcome.
 * Check your spelling and grammar.
 
-## AI and AI-assisted projects
+## Vibecoding and AI-assisted projects
 
 I'm still working out where to draw the line with AI for this kind of project, so here's where I currently stand:
 
