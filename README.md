@@ -372,6 +372,7 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [RatbagTrashOS](https://ratbagtrash.com) | ![locked](assets/locked.png) private |
 [ChannelHell](https://channelhell.net) | ![locked](assets/locked.png) private |
 [RetroHexChat](https://retrohexchat.app) | [![open](assets/open.png) available](https://github.com/rodrigomarchi/retrohexchat) |
+[Berrry Wine](https://berrry.wine) | [![open](assets/open.png) available](https://github.com/vgrichina/berrry-wine) |
 
 ## Archived
 
