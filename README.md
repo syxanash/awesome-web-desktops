@@ -72,7 +72,6 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [98 KAGE](https://ka.ge) | [![open](assets/open.png) available](https://github.com/pkage/98) |
 [Windows 1.0](https://win1.krnl386.com) | ![locked](assets/locked.png) private |
 [glenda.party](https://glenda.0x46.net) | ![locked](assets/locked.png) private |
-[VirusvAV](https://os.virusav.com) | ![locked](assets/locked.png) private |
 [Repeater](https://repeater.space) | ![locked](assets/locked.png) private |
 [WuerfelDev](https://wuerfeldev.de) | ![locked](assets/locked.png) private |
 [Make WordArt](https://makewordart.com) | ![locked](assets/locked.png) private |
@@ -186,7 +185,6 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [32by32](https://32by32.com) | ![locked](assets/locked.png) private |
 [Yosub Kim](https://www.yoyosub.com) | ![locked](assets/locked.png) private |
 [louisthings.OS](https://portfolio.louisthings.com) | ![locked](assets/locked.png) private |
-[Windo 8_1](https://cseriestechhero.github.io/kiosk-setup/services/redir/basepage8_1/session) | [![open](assets/open.png) available](https://github.com/CSeriestechhero/kiosk-setup/tree/main/services/redir/) |
 [Joey de Ruiter](https://joeyderuiter.me) | [![open](assets/open.png) available](https://github.com/0xJ0EY/Portfolio-next) |
 [Grovy Website](https://grovy.space) | ![locked](assets/locked.png) private |
 [ProzillaOS](https://os.prozilla.dev) | [![open](assets/open.png) available](https://github.com/prozilla-os/ProzillaOS) |
@@ -373,6 +371,8 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [ChannelHell](https://channelhell.net) | ![locked](assets/locked.png) private |
 [RetroHexChat](https://retrohexchat.app) | [![open](assets/open.png) available](https://github.com/rodrigomarchi/retrohexchat) |
 [Berrry Wine](https://berrry.wine) | [![open](assets/open.png) available](https://github.com/vgrichina/berrry-wine) |
+[NeXTstep](https://nextstep.krumpy.xyz) | [![open](assets/open.png) available](https://github.com/Krumpy1337/NextStepEmu) |
+[KrumpyOS](https://krumpy.xyz) | [![open](assets/open.png) available](https://github.com/Krumpy1337/KrumpyOS) |
 
 ## Archived
 
