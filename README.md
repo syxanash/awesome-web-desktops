@@ -373,6 +373,9 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [Berrry Wine](https://berrry.wine) | [![open](assets/open.png) available](https://github.com/vgrichina/berrry-wine) |
 [NeXTstep](https://nextstep.krumpy.xyz) | [![open](assets/open.png) available](https://github.com/Krumpy1337/NextStepEmu) |
 [KrumpyOS](https://krumpy.xyz) | [![open](assets/open.png) available](https://github.com/Krumpy1337/KrumpyOS) |
+[aerith.me](https://aerith.me) | ![locked](assets/locked.png) private |
+[BBSBENCH 1.3](https://bbsbench.vercel.app) | [![open](assets/open.png) available](https://github.com/hellasleeper108/bbsbench) |
+[AnthoNIX Aero](https://rockaneroll.github.io/AnthoNIX-aero/) | [![open](assets/open.png) available](https://github.com/rockaneroll/AnthoNIX-aero) |
 
 ## Archived
 
