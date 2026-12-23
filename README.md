@@ -375,6 +375,7 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [BBSBENCH 1.3](https://bbsbench.vercel.app) | [![open](assets/open.png) available](https://github.com/hellasleeper108/bbsbench) |
 [AnthoNIX Aero](https://rockaneroll.github.io/AnthoNIX-aero/) | [![open](assets/open.png) available](https://github.com/rockaneroll/AnthoNIX-aero) |
 [Homeio](https://demo.homeio.app) | [![open](assets/open.png) available](https://github.com/doctor-io/homeio) |
+[Infinite Mac](https://infinitemac.org) | [![open](assets/open.png) available](https://github.com/mihaip/infinite-mac) |
 
 ## Archived
 
