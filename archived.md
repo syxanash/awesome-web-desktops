@@ -88,9 +88,11 @@ A snapshot of the Web Desktop version should still be available on Internet Arch
 [XenOS](https://github.com/NebulaServices/XenOS) |
 [河川敷](https://web.archive.org/web/20260324235710/https://ksnjk.moo.jp/) |
 [HuopaOS](https://web.archive.org/web/20251221171721/https://allucat1000.github.io/HuopaOS/) |
+[Lucy's Computer](https://web.archive.org/web/20260907155358/https://lucypham.github.io/desktop-archive/) |
 [Ubuntu Linux Website](https://web.archive.org/web/20260109071125/https://www.damianb.dev/) |
 [So Many Diamonds](https://web.archive.org/web/20220401074943/https://fictioningcomfort.space/so-many-diamonds/) |
 [OS(KO)](https://web.archive.org/web/20260907155358/https://cmdkolab.github.io/osko/) |
+[Daylman](https://web.archive.org/web/20260310033648/https://www.daylman.com/) |
 [finDOS 98](https://findos98.com/app) |
 [akarmainOS](https://github.com/akarmain/site-desktop) |
 [VAMPII.OS](https://github.com/Vampuwu/vampii-os) |

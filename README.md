@@ -221,7 +221,6 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [macOS in CSS](https://macos-css.vercel.app) | [![open](assets/open.png) available](https://github.com/RedEdge967/MacOS-CSS) |
 [Kisimoff OS](https://kisimoff.com) | [![open](assets/open.png) available](https://github.com/kisimoff/portfolio) |
 [János Kócs \| Portfolio](https://janoskocs.com) | [![open](assets/open.png) available](https://github.com/janoskocs/portfolio) | this site occasionally goes offline |
-[public access memories](https://www.publicaccessmemories.com) | ![locked](assets/locked.png) private |
 [Wes95](https://wes.dev) | [![open](assets/open.png) available](https://github.com/WesSouza/wes.dev) |
 [Windows11-3.0](https://windowsxi.vercel.app) | [![open](assets/open.png) available](https://github.com/MishanPoudel/Windows11-3.0) | You can log in with any<br>username and password |
 [Gersigno's Portfolio](https://www.gersigno.dev) | [![open](assets/open.png) available](https://github.com/Gersigno/gersigno.github.io) |
@@ -285,7 +284,6 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [Poliqu.art 98](https://poliqu.art/98/welcome) | ![locked](assets/locked.png) private |
 [PatOS](https://www.patcanella.com/classic/) | ![locked](assets/locked.png) private | Works best with<br>Chromium based browsers |
 [Windows 99](https://win99.dev) | ![locked](assets/locked.png) private | You must create a new user<br>in the login screen first<br>before accessing the desktop |
-[Lucy's Computer](https://lucypham.github.io/desktop-archive/) | ![locked](assets/locked.png) private |
 [project vv](https://projectvv.de) | ![locked](assets/locked.png) private |
 [LeoCodes](https://leocodes.vercel.app) | [![open](assets/open.png) available](https://github.com/leonardonapoless/leocodes) |
 [Linux OS Clone](https://linux-next.vercel.app) | [![open](assets/open.png) available](https://github.com/hey-Zayn/ArchLinux-OS) |
@@ -306,7 +304,6 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [Skillz's Computer](https://aduncan.dev) | [![open](assets/open.png) available](https://github.com/aduncandev/web-xp) |
 [Portfolio - OS Style](https://linkus-star.github.io) | [![open](assets/open.png) available](https://github.com/Linkus-star/linkus-star.github.io) |
 [Adam Lambert '98](https://www.adamclambert.com) | ![locked](assets/locked.png) private |
-[Daylman](https://www.daylman.com) | ![locked](assets/locked.png) private |
 [Windows XP React Edition](https://react-xp.jamiepates.com) | [![open](assets/open.png) available](https://github.com/Cyanoxide/react-xp) |
 [Joey Legrand - Legacy](https://legrandnuage.ca) | ![locked](assets/locked.png) private |
 [Marsputer](https://marsputer.com) | ![locked](assets/locked.png) private |
@@ -330,7 +327,7 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [Murasaki's Playground](https://zixing8284.github.io/murasaki/) | [![open](assets/open.png) available](https://github.com/zixing8284/murasaki) |
 [DAX Portal](https://dax-portal.vercel.app) | [![open](assets/open.png) available](https://github.com/201Harsh/DAX-Portal) |
 [Aria](https://sumanthkm.com/aria/) | [![open](assets/open.png) available](https://github.com/skmdroid/aria) |
-[Yuki OS](https://yukios.netlify.app) | [![open](assets/open.png) available](https://github.com/Reeyuki/YukiOS) |
+[Yuki OS](https://yukios.pages.dev) | [![open](assets/open.png) available](https://github.com/Reeyuki/YukiOS) |
 [IP Linux](https://ip-os-linux.vercel.app) | [![open](assets/open.png) available](https://github.com/ikerperez12/IP-OS-LINUX) |
 [Lost OS](https://lostosbeta.neocities.org) | ![locked](assets/locked.png) private |
 [Hyggshi OS](https://hyggshiosdeveloper.github.io/hyggshi-os-website/OSmain.html) | [![open](assets/open.png) available](https://github.com/HyggshiOSDeveloper/hyggshi-os-website) |
@@ -348,7 +345,7 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [RobbyOS](https://robbyyeager.com) | ![locked](assets/locked.png) private |
 [AI System 6](https://system6.aaronlau.me) | [![open](assets/open.png) available](https://github.com/surfine/AI-System-6) |
 [scottOS](https://scott.is) | ![locked](assets/locked.png) private |
-[Bookmark OS](https://chengmarc.com) | [![open](assets/open.png) available](https://github.com/chengmarc/chengmarc.github.io) |
+[Bookmark OS](https://home.chengmarc.com) | [![open](assets/open.png) available](https://github.com/chengmarc/chengmarc.github.io) |
 [Solitaire Alone Together](https://solitairealonetogether.com) | ![locked](assets/locked.png) private |
 [Fuheshka](https://fuheshka.is-a.dev) | [![open](assets/open.png) available](https://github.com/Fuheshka/portfolio) |
 [Wiesław's Mac OS 9](https://wieslawsoltes.github.io/MacOS9/) | [![open](assets/open.png) available](https://github.com/wieslawsoltes/MacOS9) |
@@ -376,6 +373,7 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [aerith.me](https://aerith.me) | ![locked](assets/locked.png) private |
 [BBSBENCH 1.3](https://bbsbench.vercel.app) | [![open](assets/open.png) available](https://github.com/hellasleeper108/bbsbench) |
 [AnthoNIX Aero](https://rockaneroll.github.io/AnthoNIX-aero/) | [![open](assets/open.png) available](https://github.com/rockaneroll/AnthoNIX-aero) |
+[Homeio](https://demo.homeio.app) | [![open](assets/open.png) available](https://github.com/doctor-io/homeio) |
 
 ## Archived
 
