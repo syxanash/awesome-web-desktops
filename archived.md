@@ -94,5 +94,4 @@ A snapshot of the Web Desktop version should still be available on Internet Arch
 [OS(KO)](https://web.archive.org/web/20260907155358/https://cmdkolab.github.io/osko/) |
 [Daylman](https://web.archive.org/web/20260310033648/https://www.daylman.com/) |
 [finDOS 98](https://findos98.com/app) |
-[akarmainOS](https://github.com/akarmain/site-desktop) |
 [VAMPII.OS](https://github.com/Vampuwu/vampii-os) |
