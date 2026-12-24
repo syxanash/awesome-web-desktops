@@ -375,6 +375,8 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [BBSBENCH 1.3](https://bbsbench.vercel.app) | [![open](assets/open.png) available](https://github.com/hellasleeper108/bbsbench) |
 [AnthoNIX Aero](https://rockaneroll.github.io/AnthoNIX-aero/) | [![open](assets/open.png) available](https://github.com/rockaneroll/AnthoNIX-aero) |
 [Homeio](https://demo.homeio.app) | [![open](assets/open.png) available](https://github.com/doctor-io/homeio) |
+[AnthoNIX98](https://rockaneroll.github.io/AnthoNIX98/) | [![open](assets/open.png) available](https://github.com/rockaneroll/AnthoNIX98) | Press the "Wake" button<br>to access the desktop |
+[ZarateXP](https://iazara.github.io/ZarateXP-Portfolio_v1/) | [![open](assets/open.png) available](https://github.com/IAZARA/ZarateXP-Portfolio_v1) |
 
 ## Archived
 
