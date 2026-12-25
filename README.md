@@ -346,7 +346,7 @@ The web's biggest curated directory of apps, portfolios and experiments that mim
 [RobbyOS](https://robbyyeager.com) | ![locked](assets/locked.png) private |
 [AI System 6](https://system6.aaronlau.me) | [![open](assets/open.png) available](https://github.com/surfine/AI-System-6) |
 [scottOS](https://scott.is) | ![locked](assets/locked.png) private |
-[Bookmark OS](https://home.chengmarc.com) | [![open](assets/open.png) available](https://github.com/chengmarc/chengmarc.github.io) |
+[Home Page OS](https://home.chengmarc.com) | [![open](assets/open.png) available](https://github.com/chengmarc/home-page-os) |
 [Solitaire Alone Together](https://solitairealonetogether.com) | ![locked](assets/locked.png) private |
 [Fuheshka](https://fuheshka.is-a.dev) | [![open](assets/open.png) available](https://github.com/Fuheshka/portfolio) |
 [Wiesław's Mac OS 9](https://wieslawsoltes.github.io/MacOS9/) | [![open](assets/open.png) available](https://github.com/wieslawsoltes/MacOS9) |
