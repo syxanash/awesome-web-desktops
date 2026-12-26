@@ -1,8 +1,8 @@
-# Awesome Web Desktops [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Web Desktops Gallery [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 [<img src="assets/logo.png" align="right" width="120">](https://simone.computer/#/webdesktops)
 
-The web's biggest curated directory of apps, portfolios and experiments that mimic the appearance and functionality of desktop operating systems, these are commonly known as [Web Desktops](https://en.wikipedia.org/wiki/Web_desktop).
+The web's biggest curated gallery of apps, portfolios and experiments that mimic the appearance and functionality of desktop operating systems, these are commonly known as [Web Desktops](https://en.wikipedia.org/wiki/Web_desktop).
 
 ![info](assets/info.png) The links are [actively monitored](https://github.com/syxanash/awesome-web-desktops/blob/main/tools/links_monitor.rb) but if you notice a dead link or would like to contribute with your own creation you're more than welcome to do so, see the [![guide](assets/book.png) contribution guide](contributing.md).<br>
 

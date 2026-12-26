@@ -1,5 +1,5 @@
 # this script generates the main README.md file
-# in Awesome Web Desktops repository by fetching the web desktops json
+# in Web Desktops Gallery repository by fetching the web desktops json
 
 require 'json'
 require 'rest-client'
